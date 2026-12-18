@@ -50,7 +50,6 @@ testbox/
 ├── assets/                  # CSS, JS, favicon.svg
 ├── uploads/                 # загрузки изображений (.htaccess запрещает PHP)
 ├── schema.sql               # полная схема БД
-├── migration_*.sql          # инкрементальные миграции для существующей БД
 └── tz_testbox.docx          # техническое задание проекта
 ```
 
