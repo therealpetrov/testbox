@@ -1,0 +1,45 @@
+<?php
+/**
+ * testbox — конфигурация.
+ *
+ * Скопируйте этот файл в config.php и укажите свои данные.
+ * На InfinityFree значения берутся из панели: Control Panel -> MySQL Databases.
+ */
+
+return [
+    // --- База данных MySQL ---
+    'db' => [
+        // InfinityFree выдаёт хост вида sqlXXX.infinityfree.com
+        'host'    => 'sql000.infinityfree.com',
+        'name'    => 'if0_00000000_testbox',
+        'user'    => 'if0_00000000',
+        'pass'    => '',
+        'charset' => 'utf8mb4',
+    ],
+
+    /**
+     * Префикс URL, если сайт лежит не в корне домена.
+     * Например, для https://example.com/testbox/ укажите '/testbox'.
+     * Для корня домена оставьте пустую строку.
+     */
+    'base_path' => '',
+
+    /**
+     * Папка сессий. На бесплатном хостинге системный /tmp может быть
+     * недоступен на запись, поэтому по умолчанию используем data/sessions.
+     * Папка должна быть writable (на InfinityFree поставьте права 755 или 777).
+     */
+    'session_dir' => __DIR__ . '/data/sessions',
+
+    // Часовой пояс для меток времени
+    'timezone' => 'Europe/Moscow',
+
+    // Показывать подробности ошибок (только при разработке!)
+    'debug' => false,
+
+    // Генерация вопросов с помощью ИИ (Groq API: https://console.groq.com/keys)
+    'ai' => [
+        'groq_api_key' => '',
+        'model'        => 'openai/gpt-oss-120b',
+    ],
+];

@@ -1,0 +1,9 @@
+/config.php
+/data/sessions/
+/data/
+/uploads/*
+!/uploads/.htaccess
+*.log
+*.zip
+.DS_Store
+Thumbs.db

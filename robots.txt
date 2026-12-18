@@ -1,0 +1,10 @@
+# testbox — правила обхода для поисковых роботов
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /account
+Disallow: /forms/
+Disallow: /f/
+Disallow: /logout
+
+Sitemap: https://testbox.gt.tc/sitemap.xml
